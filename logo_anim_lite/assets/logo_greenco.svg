@@ -1,0 +1,5 @@
+<svg width="320" height="120" viewBox="0 0 320 120" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="60" cy="60" r="40" fill="#10B981"/>
+  <rect x="120" y="35" width="160" height="50" rx="8" fill="#111827" stroke="#10B981" stroke-width="4"/>
+  <text x="200" y="70" font-size="28" font-family="Arial" fill="#ECFDF5" text-anchor="middle">GREENCO</text>
+</svg>

@@ -1,0 +1,14 @@
+:root { font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Arial, "Apple Color Emoji", "Segoe UI Emoji"; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #0b0c10; color: #eaf1f1; }
+.container { max-width: 960px; margin: 0 auto; padding: 24px; }
+header { margin-bottom: 16px; }
+.panel { background: #11141a; border: 1px solid #1f2530; border-radius: 12px; padding: 16px; margin-bottom: 16px; }
+.row { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+input, select, button, label input { font-size: 14px; padding: 10px 12px; border-radius: 8px; border: 1px solid #2a3240; background: #0f1218; color: #eaf1f1; }
+label { display: flex; gap: 8px; align-items: center; }
+button { cursor: pointer; }
+button:disabled { opacity: 0.6; cursor: not-allowed; }
+.error { color: #ff6b6b; }
+.stage { display: grid; place-items: center; min-height: 360px; background: linear-gradient(180deg, #0f131a, #0b0c10); border-radius: 12px; overflow: hidden; }
+.stage svg { width: min(80vmin, 640px); height: auto; }
